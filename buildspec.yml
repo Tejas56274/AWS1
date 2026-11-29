@@ -4,7 +4,6 @@ phases:
   install:
     runtime-versions:
       java: corretto21
-
   build:
     commands:
       - mvn clean package
@@ -12,3 +11,7 @@ phases:
 artifacts:
   files:
     - target/*.jar
+
+cache:
+  paths:
+    - '/root/.m2/**/*'
