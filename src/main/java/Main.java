@@ -1,5 +1,8 @@
+/**
+ * @deprecated Use {@link org.example.Main} instead.
+ */
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello Maven");
+        org.example.Main.main(args);
     }
 }
