@@ -1,5 +1,8 @@
 package org.example;
 
+/**
+ * Example entry point that prints a greeting and counts from 1 to 5.
+ */
 public class Main {
 
     public static void main(String[] args) {
