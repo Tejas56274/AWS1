@@ -1,8 +1,10 @@
 version: 0.2
 
+# Build specification for AWS CodeBuild
 phases:
   install:
     runtime-versions:
+      # Using Amazon Corretto 21 (Java 21)
       java: corretto21
 
   build:
