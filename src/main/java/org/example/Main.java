@@ -1,5 +1,8 @@
 package org.example;
 
+/**
+ * Example entry point demonstrating a simple loop.
+ */
 public class Main {
 
     public static void main(String[] args) {
