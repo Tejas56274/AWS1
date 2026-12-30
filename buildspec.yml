@@ -1,5 +1,7 @@
 version: 0.2
 
+# Build specification for AWS CodeBuild
+# Uses Java Corretto 21 and builds the Maven project
 phases:
   install:
     runtime-versions:
