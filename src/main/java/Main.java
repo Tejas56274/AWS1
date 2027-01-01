@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello Maven");
+        // Delegate to the main class in the org.example package
+        org.example.Main.main(args);
     }
 }
